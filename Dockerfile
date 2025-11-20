@@ -19,6 +19,12 @@ COPY . .
 # Build the NestJS app
 RUN pnpm build
 
+
+
+# Remove devDependencies (very important)
+RUN pnpm prune --prod
+
+
 # Stage 2: Run the app in production
 FROM node:20-alpine AS runner
 
