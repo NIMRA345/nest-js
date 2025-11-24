@@ -1,0 +1,7 @@
+services:
+  nest-app:
+    container_name: nest-app
+    image: nestjs-boilerplate:latest
+    ports:
+      - "5000:8000"   # host:container → localhost:5000 maps to container 3000
+    restart: always 
